@@ -18,11 +18,6 @@
              revision="evo-17"
              clone-depth="1" />
 
-    <project path="device/xiaomi/air-kernel"
-             name="android_device_xiaomi_air-kernel"
-             remote="mt6835-devs"
-             clone-depth="1" />
-
     <project path="vendor/xiaomi/air"
              name="android_vendor_xiaomi_air"
              remote="mt6835-devs"
@@ -37,6 +32,19 @@
              name="android_vendor_xiaomi_air-micam"
              remote="mt6835-devs"
              revision="lineage-24.0"
+             clone-depth="1" />
+
+    <!-- Kernel -->
+    <project path="kernel/xiaomi/air"
+             name="kernel_xiaomi_air"
+             remote="mizdrake7"
+             revision="inline"
+             clone-depth="1" />
+
+    <project path="kernel/xiaomi/air-modules"
+             name="kernel_xiaomi_air-modules"
+             remote="mizdrake7"
+             revision="inline"
              clone-depth="1" />
 
     <!-- Hardware -->
@@ -60,13 +68,6 @@
              name="android_vendor_mediatek_ims"
              remote="mt6835-devs"
              revision="android-17-qpr0"
-             clone-depth="1" />
-
-    <!-- Extras -->
-    <project path="packages/apps/ViPER4AndroidFX"
-             name="packages_apps_ViPER4AndroidFX"
-             remote="mizdrake7"
-             revision="test"
              clone-depth="1" />
 
 </manifest>
