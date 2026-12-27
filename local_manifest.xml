@@ -20,8 +20,8 @@
 
     <project path="vendor/xiaomi/air"
              name="android_vendor_xiaomi_air"
-             remote="mt6835-devs"
-             revision="lineage-24.0"
+             remote="mizdrake7"
+             revision="lineage-24.2"
              clone-depth="1" />
 
     <project path="device/xiaomi/air-micam"
