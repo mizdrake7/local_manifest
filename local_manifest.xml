@@ -51,15 +51,15 @@
 
     <!-- Hardware -->
     <project path="hardware/xiaomi"
-             name="android_hardware_xiaomi"
-             remote="lineage"
-             revision="lineage-24.0"
+             name="hardware_xiaomi"
+             remote="mizdrake7"
+             revision="cnb-q2"
              clone-depth="1" />
 
     <project path="hardware/mediatek"
              name="android_hardware_mediatek"
              remote="mizdrake7"
-             revision="lineage-24.0"
+             revision="lineage-24.2"
              clone-depth="1" />
 
     <project path="hardware/dolby"
